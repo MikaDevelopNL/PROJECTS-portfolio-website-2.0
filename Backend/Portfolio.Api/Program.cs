@@ -26,6 +26,9 @@ builder.Services.AddOpenApi();
 
 var app = builder.Build();
 
+app.UseCors("FrontendPolicy");
+
+
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())
 {
@@ -33,8 +36,6 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-
-app.UseCors("FrontendPolicy");
 
 app.UseAuthorization();
 
