@@ -10,7 +10,7 @@ builder.Services.AddCors(options =>
 {
     options.AddPolicy("FrontendPolicy", policy =>
     {
-        policy.WithOrigins("http://localhost:63342")
+        policy.WithOrigins("https://mikadevelop.com")
             .AllowAnyHeader()
             .AllowAnyMethod();
     });
